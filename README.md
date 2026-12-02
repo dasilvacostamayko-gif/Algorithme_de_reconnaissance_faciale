@@ -119,4 +119,4 @@ Plusieurs extensions sont envisagées afin d'améliorer les performances du mod�
 
 ## 9. Auteur
 
-Étudiant en Master de Mathématiques Appliquées à l'Université de Bourgogne, particulièrement intéressé par le traitement mathématique des images, l'optimisation numérique, la vision par ordinateur et l'apprentissage automatique.
+Da Silva Costa Mayko en Master de Mathématiques Appliquées à l'Université de Bourgogne, particulièrement intéressé par le traitement mathématique des images, l'optimisation numérique, la vision par ordinateur et l'apprentissage automatique.
